@@ -1,0 +1,2 @@
+[1/50] 13.02 sec(s) Train Acc: 0.46445 | Val Acc: 0.56280 | Train Loss: 1.49704 | Val Loss: 1.23163 -> val best (acc)
+[2/50] 13.19 sec(s) Train Acc: 0.57885 | Val Acc: 0.65080 | Train Loss: 1.18547 | Val Loss: 0.99330 -> val best (acc)

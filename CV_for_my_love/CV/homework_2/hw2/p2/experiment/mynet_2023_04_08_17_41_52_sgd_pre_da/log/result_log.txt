@@ -1,0 +1,50 @@
+[1/50] 12.53 sec(s) Train Acc: 0.41920 | Val Acc: 0.48980 | Train Loss: 1.60560 | Val Loss: 1.41423 -> val best (acc)
+[2/50] 12.76 sec(s) Train Acc: 0.53030 | Val Acc: 0.57400 | Train Loss: 1.32094 | Val Loss: 1.18306 -> val best (acc)
+[3/50] 12.99 sec(s) Train Acc: 0.58590 | Val Acc: 0.59680 | Train Loss: 1.16726 | Val Loss: 1.16118 -> val best (acc)
+[4/50] 12.66 sec(s) Train Acc: 0.62190 | Val Acc: 0.63260 | Train Loss: 1.05310 | Val Loss: 1.02945 -> val best (acc)
+[5/50] 12.57 sec(s) Train Acc: 0.65915 | Val Acc: 0.65560 | Train Loss: 0.96574 | Val Loss: 0.97408 -> val best (acc)
+[6/50] 12.52 sec(s) Train Acc: 0.67580 | Val Acc: 0.66640 | Train Loss: 0.91817 | Val Loss: 0.92095 -> val best (acc)
+[7/50] 12.58 sec(s) Train Acc: 0.69215 | Val Acc: 0.67740 | Train Loss: 0.86760 | Val Loss: 0.92293 -> val best (acc)
+[8/50] 12.40 sec(s) Train Acc: 0.71140 | Val Acc: 0.69500 | Train Loss: 0.81227 | Val Loss: 0.86559 -> val best (acc)
+[9/50] 12.45 sec(s) Train Acc: 0.72625 | Val Acc: 0.69040 | Train Loss: 0.77374 | Val Loss: 0.87942
+[10/50] 13.76 sec(s) Train Acc: 0.73995 | Val Acc: 0.71220 | Train Loss: 0.73375 | Val Loss: 0.81365 -> val best (acc)
+[11/50] 14.27 sec(s) Train Acc: 0.75310 | Val Acc: 0.70960 | Train Loss: 0.70309 | Val Loss: 0.84273
+[12/50] 14.45 sec(s) Train Acc: 0.76110 | Val Acc: 0.71940 | Train Loss: 0.67121 | Val Loss: 0.80120 -> val best (acc)
+[13/50] 14.66 sec(s) Train Acc: 0.77250 | Val Acc: 0.71960 | Train Loss: 0.64396 | Val Loss: 0.78919 -> val best (acc)
+[14/50] 14.58 sec(s) Train Acc: 0.78325 | Val Acc: 0.72100 | Train Loss: 0.61997 | Val Loss: 0.82736 -> val best (acc)
+[15/50] 14.34 sec(s) Train Acc: 0.78945 | Val Acc: 0.72620 | Train Loss: 0.59117 | Val Loss: 0.79963 -> val best (acc)
+[16/50] 14.13 sec(s) Train Acc: 0.80050 | Val Acc: 0.74060 | Train Loss: 0.56961 | Val Loss: 0.76366 -> val best (acc)
+[17/50] 14.05 sec(s) Train Acc: 0.84150 | Val Acc: 0.76580 | Train Loss: 0.46228 | Val Loss: 0.67960 -> val best (acc)
+[18/50] 14.17 sec(s) Train Acc: 0.85815 | Val Acc: 0.76780 | Train Loss: 0.42976 | Val Loss: 0.67020 -> val best (acc)
+[19/50] 14.12 sec(s) Train Acc: 0.85825 | Val Acc: 0.76960 | Train Loss: 0.41731 | Val Loss: 0.66980 -> val best (acc)
+[20/50] 14.30 sec(s) Train Acc: 0.86455 | Val Acc: 0.77540 | Train Loss: 0.39674 | Val Loss: 0.66058 -> val best (acc)
+[21/50] 14.40 sec(s) Train Acc: 0.86955 | Val Acc: 0.76920 | Train Loss: 0.39225 | Val Loss: 0.66345
+[22/50] 13.98 sec(s) Train Acc: 0.87395 | Val Acc: 0.77400 | Train Loss: 0.38072 | Val Loss: 0.66292
+[23/50] 14.16 sec(s) Train Acc: 0.87740 | Val Acc: 0.77480 | Train Loss: 0.37195 | Val Loss: 0.66315
+[24/50] 14.11 sec(s) Train Acc: 0.87660 | Val Acc: 0.77240 | Train Loss: 0.36811 | Val Loss: 0.65944
+[25/50] 13.95 sec(s) Train Acc: 0.88070 | Val Acc: 0.77360 | Train Loss: 0.35396 | Val Loss: 0.65904
+[26/50] 14.02 sec(s) Train Acc: 0.88020 | Val Acc: 0.77340 | Train Loss: 0.35182 | Val Loss: 0.66425
+[27/50] 14.29 sec(s) Train Acc: 0.88460 | Val Acc: 0.77920 | Train Loss: 0.34627 | Val Loss: 0.66101 -> val best (acc)
+[28/50] 14.13 sec(s) Train Acc: 0.88730 | Val Acc: 0.77660 | Train Loss: 0.33814 | Val Loss: 0.65996
+[29/50] 13.99 sec(s) Train Acc: 0.88940 | Val Acc: 0.77340 | Train Loss: 0.33641 | Val Loss: 0.66299
+[30/50] 14.10 sec(s) Train Acc: 0.89230 | Val Acc: 0.77380 | Train Loss: 0.32922 | Val Loss: 0.66355
+[31/50] 14.30 sec(s) Train Acc: 0.89285 | Val Acc: 0.78040 | Train Loss: 0.31960 | Val Loss: 0.66041 -> val best (acc)
+[32/50] 15.13 sec(s) Train Acc: 0.89415 | Val Acc: 0.77840 | Train Loss: 0.31919 | Val Loss: 0.66233
+[33/50] 14.41 sec(s) Train Acc: 0.89840 | Val Acc: 0.77840 | Train Loss: 0.30400 | Val Loss: 0.66085
+[34/50] 13.96 sec(s) Train Acc: 0.89990 | Val Acc: 0.77900 | Train Loss: 0.30114 | Val Loss: 0.65775
+[35/50] 14.01 sec(s) Train Acc: 0.90115 | Val Acc: 0.77880 | Train Loss: 0.30421 | Val Loss: 0.66536
+[36/50] 14.48 sec(s) Train Acc: 0.89830 | Val Acc: 0.78020 | Train Loss: 0.30371 | Val Loss: 0.65723
+[37/50] 14.55 sec(s) Train Acc: 0.90140 | Val Acc: 0.77980 | Train Loss: 0.30191 | Val Loss: 0.65872
+[38/50] 14.51 sec(s) Train Acc: 0.90235 | Val Acc: 0.77760 | Train Loss: 0.30326 | Val Loss: 0.66033
+[39/50] 14.38 sec(s) Train Acc: 0.90260 | Val Acc: 0.77980 | Train Loss: 0.29825 | Val Loss: 0.65675
+[40/50] 14.58 sec(s) Train Acc: 0.90185 | Val Acc: 0.78060 | Train Loss: 0.29803 | Val Loss: 0.65786 -> val best (acc)
+[41/50] 14.40 sec(s) Train Acc: 0.90265 | Val Acc: 0.78200 | Train Loss: 0.30100 | Val Loss: 0.65628 -> val best (acc)
+[42/50] 14.28 sec(s) Train Acc: 0.90155 | Val Acc: 0.78000 | Train Loss: 0.29895 | Val Loss: 0.65711
+[43/50] 14.13 sec(s) Train Acc: 0.90230 | Val Acc: 0.78200 | Train Loss: 0.29480 | Val Loss: 0.65895 -> val best (acc)
+[44/50] 14.53 sec(s) Train Acc: 0.90180 | Val Acc: 0.78340 | Train Loss: 0.29600 | Val Loss: 0.65420 -> val best (acc)
+[45/50] 14.26 sec(s) Train Acc: 0.90315 | Val Acc: 0.77920 | Train Loss: 0.29713 | Val Loss: 0.65902
+[46/50] 14.42 sec(s) Train Acc: 0.90475 | Val Acc: 0.78180 | Train Loss: 0.29306 | Val Loss: 0.65385
+[47/50] 14.40 sec(s) Train Acc: 0.90385 | Val Acc: 0.78180 | Train Loss: 0.29459 | Val Loss: 0.65864
+[48/50] 14.29 sec(s) Train Acc: 0.90290 | Val Acc: 0.78240 | Train Loss: 0.29629 | Val Loss: 0.65688
+[49/50] 14.23 sec(s) Train Acc: 0.90475 | Val Acc: 0.78000 | Train Loss: 0.29126 | Val Loss: 0.66075
+[50/50] 14.35 sec(s) Train Acc: 0.90390 | Val Acc: 0.78020 | Train Loss: 0.29130 | Val Loss: 0.65808
